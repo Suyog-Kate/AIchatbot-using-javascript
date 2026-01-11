@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot</title>
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+
+<body>
+
+    <div class="chatcontainer" id="chat-container">
+        <div class="aichat-box">
+            <img src="AIimage.jpg" class="avatar" alt="AI">
+            <div class="AI-chat-area">Hello, how can I help you?</div>
+        </div>
+    </div>
+
+    <div id="image-preview-container" style="display: none; text-align: center; background: #4d4949;">
+        <img id="image-preview" src="" style="width: 50px; border-radius: 10px; margin-bottom: 5px;">
+    </div>
+
+    <div class="prompt-area">
+        <input type="text" id="prompt" placeholder="Enter your message..." autocomplete="off">
+
+        <button id="image-btn" title="Upload image">
+            <input type="file" id="image-input" accept="image/*" hidden>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" stroke="white" fill="none" stroke-width="1.5">
+                <path d="M14.5 2h-5a1.5 1.5 0 0 0 0 3h5a1.5 1.5 0 0 0 0-3z"/>
+                <path d="M8 15h3.5M8 11h8"/>
+                <path d="M16 3.5c1.55.05 2.48.22 3.12.86C20 5.24 20 6.65 20 9.48V16c0 2.83 0 4.24-.88 5.12C18.24 22 16.82 22 14 22H10c-2.83 0-4.24 0-5.12-.88C4 20.24 4 18.83 4 16V9.48c0-2.83 0-4.24.88-5.12.64-.64 1.57-.81 3.12-.86"/>
+            </svg>
+        </button>
+
+        <button id="submit" title="Send message">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" stroke="white" fill="none" stroke-width="1.5">
+                <path d="M12 5.5V19M18 11s-4.42-6-6-6-6 6-6 6"/>
+            </svg>
+        </button>
+    </div>
+
+    <script src="scripting.js"></script>
+</body>
+
+</html>

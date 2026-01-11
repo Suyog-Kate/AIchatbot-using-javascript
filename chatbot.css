@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.chatcontainer {
+    flex: 1;
+    background-color: rgb(77, 73, 73);
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* Common Box Styles */
+
+.userchat-box,
+.aichat-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    max-width: 80%;
+}
+
+.userchat-box {
+    align-self: flex-end;
+    flex-direction: row-reverse;
+}
+
+.aichat-box {
+    align-self: flex-start;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    filter: drop-shadow(2px 2px 5px black);
+}
+
+.user-chat-area,
+.AI-chat-area {
+    padding: 15px 20px;
+    font-size: 18px;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.user-chat-area {
+    background-color: black;
+    color: white;
+    border-radius: 20px 0 20px 20px;
+}
+
+.AI-chat-area {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    border-radius: 0 20px 20px 20px;
+    box-shadow: 2px 2px 10px black;
+}
+
+.choose_img {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.prompt-area {
+    height: 100px;
+    background-color: rgb(77, 73, 73);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.prompt-area input {
+    width: 50%;
+    height: 60px;
+    background-color: black;
+    border: none;
+    border-radius: 30px;
+    padding: 0 20px;
+    color: white;
+    font-size: 18px;
+}
+
+.prompt-area button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: black;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.prompt-area button:hover {
+    background-color: #333;
+}
